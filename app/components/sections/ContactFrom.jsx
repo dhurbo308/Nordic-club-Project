@@ -1,0 +1,51 @@
+import React from 'react'
+import Container from '../common/Container'
+import Heading from '../common/Heading';
+import { HiOutlinePhoneArrowDownLeft } from "react-icons/hi2";
+import Flex from '../common/Flex';
+import Button from '../common/Button';
+import Star from '../common/Star';
+import SmollTitle from '../common/SmollTitle';
+
+const ContactFrom = () => {
+  return (
+    <>
+    <div className="bg-[url('/images/promotional.png')] py-36 bg-cover bg-no-repeat bg-center ">
+        <Container>
+          <Flex className={'relative lg:flex-row flex-col'}>
+            <div className="lg:w-[50%] px-3">
+              <Star/>
+            <Heading className={'text-2xl text-white font-gilda py-5 pb-30 lg:pb-0 lg:w-[495px]'} text={'Each of our guest rooms feature a private bath, wi-fi, cable television and include full breakfast.'} as={'h3'}/>
+            <div className="flex items-center">
+              <div className="">
+                <HiOutlinePhoneArrowDownLeft className='size-12 text-white'/>
+              </div>
+              <div className="">
+                <Heading className={'text-[15px] text-white font-barlow'} text={'Reservation'} as={'h6'}/>
+                <Heading className={'text-[27px] text-white font-barlow'} text={'855 1010 555'} as={'h4'}/>
+              </div>
+            </div>
+        </div>
+        <div className="">
+          <div className="bg-accent py-7 px-5 lg:w-[400px] absolute -bottom-50  right-0">
+          <SmollTitle className={'text-secondary'} smollText={'ROOMS & SUITES'}/>
+          <Heading className={'text-2xl lg:text-3xl pb-3 text-textDark font-gilda'} text={'Hotel Booking Form'} as={'h4'}/>
+          <form action="">
+            <input className='w-full mb-3 py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Check in' />
+            <input className='w-full mb-3 py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Check out' />
+            <div className="flex items-center justify-between">
+              <input className='w-[130px] lg:w-[165px] py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Adults' />
+            <input className='w-[130px] lg:w-[165px] py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Children' />
+            </div>
+            <Button className={'w-full py-2 bg-primary mt-6 tracking-widest'} btnText={"CHECK AVALLITY"}/>
+          </form>
+        </div>
+        </div>
+          </Flex>
+        </Container>
+    </div>
+    </>
+  )
+}
+
+export default ContactFrom

@@ -1,14 +1,27 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Gilda_Display, Barlow, Barlow_Condensed } from "next/font/google";
 import "./globals.css";
+import Nevbar from "./components/layout/Nevbar";
+import Footer from "./components/layout/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+// Gilda Display font
+const gilda = Gilda_Display({
+  variable: "--font-gilda",
   subsets: ["latin"],
+  weight: ["400"], // Gilda Display এর একটাই weight আছে
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+// Barlow font
+const barlow = Barlow({
+  variable: "--font-barlow",
   subsets: ["latin"],
+  weight: ["400", "500", "700"], // প্রয়োজনে পরিবর্তন করো
+});
+
+// Barlow Condensed font
+const barlowCondensed = Barlow_Condensed({
+  variable: "--font-condensed",
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
 });
 
 export const metadata = {
@@ -20,9 +33,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+        className={`${gilda.variable} ${barlow.variable} ${barlowCondensed.variable} antialiased`} >
+          <Nevbar/>
         {children}
+        <Footer/>
       </body>
     </html>
   );
