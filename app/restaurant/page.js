@@ -11,7 +11,7 @@ const page = () => {
       <RestaurantHero/>  
       <RestaurantAbout/>
       <RestaurantMenu/>
-      <Client/>
+      <Client showBookingForm={true}/>
     </>
 
     

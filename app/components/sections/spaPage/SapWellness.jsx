@@ -6,11 +6,12 @@ import Title from '../../common/Title'
 import Peragrap from '../../common/Peragrap'
 import { HiOutlinePhoneArrowDownLeft } from "react-icons/hi2";
 import Heading from '../../common/Heading'
+import { SpaWellnessBgColor } from '@/app/constants/colors'
 
 const SapWellness = () => {
   return (
     <>
-    <div className="pt-20 px-3">
+    <div style={{ backgroundColor: SpaWellnessBgColor }} className="pt-20 px-3">
         <Container>
             <div className="">
                 <Star/>

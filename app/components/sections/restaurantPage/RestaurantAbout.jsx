@@ -6,11 +6,12 @@ import Title from '../../common/Title'
 import Peragrap from '../../common/Peragrap'
 import Heading from '../../common/Heading'
 import { WiTime9 } from "react-icons/wi";
+import { RestaurantAboutBgColor } from '@/app/constants/colors'
 
 const RestaurantAbout = () => {
   return (
     <>
-    <div className="py-20 px-3">
+    <div style={{ backgroundColor: RestaurantAboutBgColor }} className="py-20 px-3">
         <Container>
         <div className="">
             <Star/>

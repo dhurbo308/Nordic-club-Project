@@ -1,50 +1,225 @@
-import React from 'react'
-import Container from '../common/Container'
-import Heading from '../common/Heading'
-import Peragrap from '../common/Peragrap'
-import Image from 'next/image'
-import jumes from '@/public/images/jumes.png'
+// import React from 'react'
+// import Container from '../common/Container'
+// import Heading from '../common/Heading'
+// import Peragrap from '../common/Peragrap'
+// import Image from 'next/image'
+// import jumes from '@/public/images/jumes.png'
+// import { IoIosStar } from "react-icons/io";
+// import SmollTitle from '../common/SmollTitle'
+// import Title from '../common/Title'
+// import BookingForm from "../forms/BookingForm";
+
+// const Client = () => {
+//   return (
+//     <>
+//     <div className="bg-[url('/images/client.png')] pt-40 pb-20">
+//         <Container>
+//             <div className="relative lg:w-[699px] m-auto px-3 lg:px-0">
+//                 <SmollTitle className={'text-white'} smollText={'Testimonials'}/>
+//                 <Title className={'text-white'} titleText={"What Client's Say?"}/>
+//                 <Peragrap className={'text-white py-5'} peraText={'Hotel dapibus asue metus the nec feusiate eraten miss hendreri net ve ante the lemon sanleo nectan feugiat erat hendrerit necuis ve ante otel inilla duiman at finibus viverra neca the sene on satien the miss drana inc fermen norttito sit space, mus nellentesque habitan.'}/>
+//                 <div className="flex items-end gap-x-15">
+//                     <div className="flex gap-x-2 items-center">
+//                         <div className="">
+//                             <Image src={jumes}/>
+//                         </div>
+//                         <div className="">
+//                             <div className="flex items-center justify-center text-yellow-500 gap-x-1">
+//                                 <IoIosStar className='size-3'/>
+//                                 <IoIosStar className='size-3'/>
+//                                 <IoIosStar className='size-3'/>
+//                                 <IoIosStar className='size-3'/>
+//                                 <IoIosStar className='size-3'/>
+//                             </div>
+//                             <Heading className={'text-base text-white font-condensed'} text={'James bond'} as={'h5'}/>
+//                             <Heading className={'text-[10px] text-white font-barlow'} text={'Guest review '} as={'h6'}/>
+//                         </div>
+//                     </div>
+//                     <div className="flex items-center gap-x-2">
+//                         <div className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"></div>
+//                         <div className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"></div>
+//                         <div className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"></div>
+//                     </div>
+//                     {/* <BookingForm /> */}
+//                     <div className="absolute lg:right-[-400px] lg:top-[-12px] bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6">
+//                     <SmollTitle className="text-secondary" smollText="ROOMS & SUITES" />
+//                     <Heading
+//                     className="text-2xl lg:text-3xl pb-3 text-textDark font-gilda"
+//                     text="Hotel Booking Form"
+//                     as="h4"
+//                     />
+//                     <BookingForm />
+//                     </div>
+                        
+//                 </div>
+                  
+//             </div>
+            
+//         </Container>
+//     </div>
+//     </>
+//   )
+// }
+
+// export default Client
+
+// // import React from "react";
+// // import Container from "../common/Container";
+// // import Heading from "../common/Heading";
+// // import Peragrap from "../common/Peragrap";
+// // import Image from "next/image";
+// // import jumes from "@/public/images/jumes.png";
+// // import { IoIosStar } from "react-icons/io";
+// // import SmollTitle from "../common/SmollTitle";
+// // import Title from "../common/Title";
+// // import BookingForm from "../forms/BookingForm"; // client component
+
+// // const Client = () => {
+// //   return (
+// //     <div className="bg-[url('/images/client.png')] bg-cover bg-center pt-40 pb-20 relative">
+// //       <Container>
+// //         <div className="relative lg:w-[699px] mx-auto px-3 lg:px-0 text-center">
+// //           {/* Section Titles */}
+// //           <SmollTitle className="text-white" smollText="Testimonials" />
+// //           <Title className="text-white" titleText="What Client's Say?" />
+// //           <Peragrap
+// //             className="text-white py-5"
+// //             peraText="Hotel dapibus asue metus the nec feusiate eraten miss hendreri net ve ante the lemon sanleo nectan feugiat erat hendrerit necuis ve ante otel inilla duiman at finibus viverra neca the sene on satien the miss drana inc fermen norttito sit space, mus nellentesque habitan."
+// //           />
+
+// //           {/* Content Section */}
+// //           <div className="flex flex-col lg:flex-row items-center justify-between gap-y-8 lg:gap-x-20">
+// //             {/* Left: Client Info */}
+// //             <div className="flex items-center gap-x-4">
+// //               <Image src={jumes} alt="Client" className="rounded-full w-16 h-16" />
+// //               <div>
+// //                 <div className="flex items-center text-yellow-500 justify-center lg:justify-start gap-x-1">
+// //                   {[...Array(5)].map((_, i) => (
+// //                     <IoIosStar key={i} className="size-3" />
+// //                   ))}
+// //                 </div>
+// //                 <Heading
+// //                   className="text-base text-white font-condensed mt-1"
+// //                   text="James Bond"
+// //                   as="h5"
+// //                 />
+// //                 <Heading
+// //                   className="text-[12px] text-white font-barlow"
+// //                   text="Guest Review"
+// //                   as="h6"
+// //                 />
+// //               </div>
+// //             </div>
+
+// //             {/* Dots (testimonial indicators) */}
+// //             <div className="flex items-center justify-center gap-x-2">
+// //               {[1, 2, 3].map((dot) => (
+// //                 <div
+// //                   key={dot}
+// //                   className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500 cursor-pointer"
+// //                 ></div>
+// //               ))}
+// //             </div>
+
+// //             {/* Right: Booking Form (client component) */}
+// //             <div className="absolute lg:right-[-420px] lg:top-[-12px] bg-[#f6f2ed] shadow-xl w-full max-w-[400px] p-6 rounded-xl">
+// //               <SmollTitle className="text-secondary" smollText="ROOMS & SUITES" />
+// //               <Heading
+// //                 className="text-2xl lg:text-3xl pb-3 text-textDark font-gilda"
+// //                 text="Hotel Booking Form"
+// //                 as="h4"
+// //               />
+// //               <BookingForm />
+// //             </div>
+// //           </div>
+// //         </div>
+// //       </Container>
+// //     </div>
+// //   );
+// // };
+
+// // export default Client;
+
+//Dynamically load the Bookingform
+"use client"; // because BookingForm will be interactive (client-side)
+import React from "react";
+import Container from "../common/Container";
+import Heading from "../common/Heading";
+import Peragrap from "../common/Peragrap";
+import Image from "next/image";
+import jumes from "@/public/images/jumes.png";
 import { IoIosStar } from "react-icons/io";
-import SmollTitle from '../common/SmollTitle'
-import Title from '../common/Title'
+import SmollTitle from "../common/SmollTitle";
+import Title from "../common/Title";
+import dynamic from "next/dynamic";
 
-const Client = () => {
+// Dynamically import BookingForm (to keep SSR for rest of component)
+const BookingForm = dynamic(() => import("../forms/BookingForm"), {
+  ssr: false,
+});
+
+const Client = ({ showBookingForm = false }) => {
   return (
-    <>
-    <div className="bg-[url('/images/client.png')] pt-40 pb-20">
-        <Container>
-            <div className="lg:w-[699px] m-auto px-3 lg:px-0">
-                <SmollTitle className={'text-white'} smollText={'Testimonials'}/>
-                <Title className={'text-white'} titleText={"What Client's Say?"}/>
-                <Peragrap className={'text-white py-5'} peraText={'Hotel dapibus asue metus the nec feusiate eraten miss hendreri net ve ante the lemon sanleo nectan feugiat erat hendrerit necuis ve ante otel inilla duiman at finibus viverra neca the sene on satien the miss drana inc fermen norttito sit space, mus nellentesque habitan.'}/>
-                <div className="flex items-end gap-x-15">
-                    <div className="flex gap-x-2 items-center">
-                        <div className="">
-                            <Image src={jumes}/>
-                        </div>
-                        <div className="">
-                            <div className="flex items-center justify-center text-yellow-500 gap-x-1">
-                                <IoIosStar className='size-3'/>
-                                <IoIosStar className='size-3'/>
-                                <IoIosStar className='size-3'/>
-                                <IoIosStar className='size-3'/>
-                                <IoIosStar className='size-3'/>
-                            </div>
-                            <Heading className={'text-base text-white font-condensed'} text={'James bond'} as={'h5'}/>
-                            <Heading className={'text-[10px] text-white font-barlow'} text={'Guest review '} as={'h6'}/>
-                        </div>
-                    </div>
-                    <div className="flex items-center gap-x-2">
-                        <div className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"></div>
-                        <div className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"></div>
-                        <div className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"></div>
-                    </div>
-                </div>
-            </div>
-        </Container>
-    </div>
-    </>
-  )
-}
+    <div className="bg-[url('/images/client.png')] pt-40 pb-20 relative">
+      <Container>
+        <div className="lg:w-[699px] m-auto px-3 lg:px-0 relative">
+          <SmollTitle className="text-white" smollText="Testimonials" />
+          <Title className="text-white" titleText="What Client's Say?" />
+          <Peragrap
+            className="text-white py-5"
+            peraText="Hotel dapibus asue metus the nec feusiate eraten miss hendreri net ve ante the lemon sanleo nectan feugiat erat hendrerit necuis ve ante otel inilla duiman at finibus viverra neca the sene on satien the miss drana inc fermen norttito sit space, mus nellentesque habitan."
+          />
 
-export default Client
+          {/* Client Info */}
+          <div className="flex items-end justify-between mt-5">
+            <div className="flex gap-x-3 items-center">
+              <Image src={jumes} alt="client" />
+              <div>
+                <div className="flex items-center text-yellow-500 gap-x-1">
+                  {[...Array(5)].map((_, i) => (
+                    <IoIosStar key={i} className="size-3" />
+                  ))}
+                </div>
+                <Heading
+                  className="text-base text-white font-condensed"
+                  text="James Bond"
+                  as="h5"
+                />
+                <Heading
+                  className="text-[10px] text-white font-barlow"
+                  text="Guest review"
+                  as="h6"
+                />
+              </div>
+            </div>
+
+            {/* Dots */}
+            <div className="flex items-center gap-x-2">
+              {[...Array(3)].map((_, i) => (
+                <div
+                  key={i}
+                  className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"
+                ></div>
+              ))}
+            </div>
+          </div>
+
+          {/* Only show booking form when requested (on Restaurant page) */}
+          {showBookingForm && (
+            <div className="absolute lg:right-[-420px] lg:top-[7px] bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6">
+              <SmollTitle className="text-secondary" smollText="ROOMS & SUITES" />
+              <Heading
+                className="text-2xl lg:text-3xl pb-3 text-textDark font-gilda"
+                text="Hotel Booking Form"
+                as="h4"
+              />
+              <BookingForm />
+            </div>
+          )}
+        </div>
+      </Container>
+    </div>
+  );
+};
+
+export default Client;

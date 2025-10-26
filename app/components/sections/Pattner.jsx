@@ -5,12 +5,13 @@ import pattnerOne from '@/public/images/pattnerOne.png'
 import pattnerTow from '@/public/images/pattnerTwo.png'
 import PattnerThree from '@/public/images/pattnerThree.png'
 import PattnerFour from '@/public/images/pattnerFour.png'
+import { PartnerBgColor } from '@/app/constants/colors'
 
 
 const Pattner = () => {
   return (
     <>
-    <div className="lg:py-10 pt-20 ">
+    <div style={{ backgroundColor: PartnerBgColor}} className="lg:py-10 pt-20 ">
         <Container>
             <div className='flex items-center gap-x-10'>
                 {[pattnerOne, pattnerTow, PattnerThree, PattnerFour].map((item, index)=>(

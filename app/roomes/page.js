@@ -1,11 +1,22 @@
 import React from 'react'
-import Heading from '../components/common/Heading'
+import RoomAndSuiteHero from '../components/sections/roomPage/RoomAndSuiteHero'
+import Pattner from '../components/sections/Pattner'
+import ContactFrom from '../components/sections/ContactFrom'
+import ExtraService from '../components/sections/ExtraService'
+import SearchRoom from '../components/sections/roomPage/SearchRoom'
+import RoomPromotional from '../components/sections/roomPage/RoomPromotional'
+
 
 const page = () => {
   return (
-    <div className='py-50 bg-amber-200'>
-        <Heading className={'text-3xl text-center'} text={'Well Come To Rooms & Suites Part'} as={'h2'}/>
-    </div>
+    <>
+    <RoomAndSuiteHero/>
+    <RoomPromotional/>
+    <SearchRoom/>
+    <ExtraService bgColor="#000000"/>
+    <ContactFrom/>
+    <Pattner/>
+    </>
   )
 }
 

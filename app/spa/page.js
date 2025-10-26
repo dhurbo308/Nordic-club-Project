@@ -4,15 +4,16 @@ import Service from '../components/sections/Service'
 import SpaEtiquette from '../components/sections/spaPage/SpaEtiquette'
 import Client from '../components/sections/Client'
 import SpaHero from '../components/sections/spaPage/SpaHero'
+import SpaService from '../components/sections/spaPage/SpaService'
 
 const page = () => {
   return (
     <>
     <SpaHero/>
     <SapWellness/>
-    <Service/>
+    <SpaService/>
     <SpaEtiquette/>
-    <Client/>
+    <Client showBookingForm={true}/>
     </>
   )
 }

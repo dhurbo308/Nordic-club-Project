@@ -10,11 +10,12 @@ import luxuryTwo from '@/public/images/luxuryTwo.png'
 import Star from '../common/Star';
 import SmollTitle from '../common/SmollTitle';
 import Title from '../common/Title';
+import { luxuryBgColor } from '@/app/constants/colors';
 
 const Luxury = () => {
   return (
     <>
-    <div className="lg:py-50 py-15 px-3">
+    <div style={{ backgroundColor: luxuryBgColor }} className="lg:py-50 py-15 px-3">
         <Container>
             <Flex className={'lg:flex-row flex-col'}>
                 <div className="lg:w-[50%]">

@@ -1,0 +1,141 @@
+{
+  "title": "Restaurant Menu",
+  "subtitle": "Luxury Hotel",
+  "categories": [
+    {
+      "name": "Dessert",
+      "items": [
+        {
+          "name": "Mozzarella Dippers",
+          "price": "27$",
+          "description": "Fried mozzarella sticks, marinara sauce"
+        },
+        {
+          "name": "Caesar Salad",
+          "price": "15$",
+          "description": "Classic Caesar salad, croutons, parmesan"
+        },
+        {
+          "name": "Grilled Chicken",
+          "price": "22$",
+          "description": "Grilled chicken breast, seasonal vegetables"
+        },
+        {
+          "name": "Garlic Bread",
+          "price": "10$",
+          "description": "Freshly baked garlic bread with butter"
+        },
+        {
+          "name": "Soup of the Day",
+          "price": "12$",
+          "description": "Ask our waiter for today’s special soup"
+        },
+        {
+          "name": "Beef Steak",
+          "price": "45$",
+          "description": "Grilled ribeye steak served with mashed potatoes"
+        }
+      ]
+    },
+    {
+      "name": "Starter",
+      "items": [
+        {
+          "name": "Garlic Bread",
+          "price": "10$",
+          "description": "Freshly baked garlic bread with butter"
+        },
+        {
+          "name": "Soup of the Day",
+          "price": "12$",
+          "description": "Ask our waiter for today’s special soup"
+        },
+         {
+          "name": "Grilled Chicken",
+          "price": "22$",
+          "description": "Grilled chicken breast, seasonal vegetables"
+        },
+        {
+          "name": "Garlic Bread",
+          "price": "10$",
+          "description": "Freshly baked garlic bread with butter"
+        },
+        {
+          "name": "Soup of the Day",
+          "price": "12$",
+          "description": "Ask our waiter for today’s special soup"
+        },
+        {
+          "name": "Beef Steak",
+          "price": "45$",
+          "description": "Grilled ribeye steak served with mashed potatoes"
+        }
+      ]
+    },
+    {
+      "name": "Mains",
+      "items": [
+        {
+          "name": "Beef Steak",
+          "price": "45$",
+          "description": "Grilled ribeye steak served with mashed potatoes"
+        },
+        {
+          "name": "Salmon Fillet",
+          "price": "39$",
+          "description": "Pan-seared salmon, lemon butter sauce"
+        },
+         {
+          "name": "Garlic Bread",
+          "price": "10$",
+          "description": "Freshly baked garlic bread with butter"
+        },
+        {
+          "name": "Soup of the Day",
+          "price": "12$",
+          "description": "Ask our waiter for today’s special soup"
+        },
+         {
+          "name": "Grilled Chicken",
+          "price": "22$",
+          "description": "Grilled chicken breast, seasonal vegetables"
+        },
+        {
+          "name": "Garlic Bread",
+          "price": "10$",
+          "description": "Freshly baked garlic bread with butter"
+        }
+      ]
+    },
+    {
+      "name": "Salads",
+      "items": [
+        {
+          "name": "Greek Salad",
+          "price": "18$",
+          "description": "Tomatoes, cucumbers, olives, feta cheese"
+        },
+        {
+          "name": "Tuna Salad",
+          "price": "20$",
+          "description": "Fresh tuna, lettuce, boiled eggs, dressing"
+        },
+        {
+          "name": "Mozzarella Dippers",
+          "price": "27$",
+          "description": "Fried mozzarella sticks, marinara sauce"
+        },
+        {
+          "name": "Caesar Salad",
+          "price": "15$",
+          "description": "Classic Caesar salad, croutons, parmesan"
+        },
+        {
+          "name": "Grilled Chicken",
+          "price": "22$",
+          "description": "Grilled chicken breast, seasonal vegetables"
+        }
+      ]
+    }
+  ]
+}

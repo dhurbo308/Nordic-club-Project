@@ -12,6 +12,7 @@ import Wifi from '@/public/images/icon/Wifi';
 import Star from '../common/Star';
 import SmollTitle from '../common/SmollTitle';
 import Title from '../common/Title';
+import { PromotionalServiceBgColor } from '@/app/constants/colors';
 
 const Promotional = () => {
   return (
@@ -31,7 +32,7 @@ const Promotional = () => {
         </Container>
     </div>
 
-    <div className="relative">
+    <div style={{ backgroundColor: PromotionalServiceBgColor }} className="relative">
         <Container>
             <div className="lg:w-[1350px] absolute top-0 right-0 bg-black lg:pl-15 lg:pr-32 pb-3">
                 <SmollTitle className={'pl-3 lg:pl-0 py-16 text-primary'} smollText={'Our Services'}/>
@@ -55,7 +56,7 @@ const Promotional = () => {
                 </Flex>
             </div>
 
-            <div className="lg:pt-96 pt-[800px] pb-25">
+            <div style={{ backgroundColor: PromotionalServiceBgColor }} className="lg:pt-96 pt-[800px] pb-25">
                 <Flex className={'lg:flex-row flex-col gap-y-4'}>
                     <div className="lg:w-[31%] bg-white px-3 py-5 shadow-2xl">
                         <Bati className={'size-20'}/>

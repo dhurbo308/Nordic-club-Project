@@ -5,23 +5,35 @@ import Heading from '../common/Heading'
 import Peragrap from '../common/Peragrap'
 import Link from 'next/link'
 import { HiOutlinePhoneArrowDownLeft } from "react-icons/hi2";
+import Button from '../common/Button';
 
 const Footer = () => {
   return (
     <div className="bg-black py-20 px-5 lg:px-3">
       <Container>
         <div className='flex lg:flex-row flex-col justify-between'>
-          <div className="lg:w-[40%]">
-          <Heading className={'text-2xl text-white font-gilda pb-5'} text={'About Hotel'} as={'h3'}/>
-          <Peragrap className={'text-white'} peraText={'Welcome to the best five-star deluxe hotel in New York. Hotel elementum sesue the aucan vestibulum aliquam justo in sapien rutrum volutpat.'}/>
+          <div className="lg:w-[40%] flex flex-col justify-between">
+            <div>
+              <Heading className={'text-2xl text-white font-gilda pb-5'} text={'About Hotel'} as={'h3'}/>
+              <Peragrap className={'text-white'} peraText={'Welcome to the best five-star deluxe hotel in New York. Hotel elementum sesue the aucan vestibulum aliquam justo in sapien rutrum volutpat.'}/>
+
+            </div>
+            <Link href="/">
+              <Button
+                className="w-[120px] h-[45px] bg-[#1A1A1A] text-white font-barlow text-[15px]"
+                btnText="Home"
+              />
+            </Link>
+          
           </div>
+           
           <div className="lg:w-[28%]">
           <Heading className={'text-2xl text-white font-gilda pb-5'} text={'About Hotel'} as={'h3'}/>
           <ul>
             {[
               {name:'Home', path: '/'},
-              {name:'Room & Suites', path: '/'},
-              {name:'Restaurant', path: '/'},
+              {name:'Room & Suites', path: '/roomes'},
+              {name:'Restaurant', path: '/restaurant'},
               {name:'About Hotel ', path: '/'},
               {name:'Contact ', path: '/'},
             ].map((item, index)=>(

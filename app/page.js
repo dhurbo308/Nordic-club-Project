@@ -17,12 +17,12 @@ export default function Home() {
     <HomeHero/>
     <Luxury/>
     <Room/>
-    <ExtraService/>
+    <ExtraService bgColor="#ffffff"/>
     <Promotional/>
     <Client/>
     <Service/>
     <OurNews/>
-    <ContactFrom/>
+    <ContactFrom showBookingForm={true}/>
     <Pattner/>
     </div>
   );
