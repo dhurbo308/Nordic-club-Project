@@ -111,6 +111,7 @@ const Nevbar = () => {
         { name: "Gallery", path: "/pages/gallery" },
         { name: "Team", path: "/pages/team" },
         { name: "Pricing", path: "/pages/pricing" },
+        { name: "Careers", path: "/pages/careers" },
       ],
     },
 

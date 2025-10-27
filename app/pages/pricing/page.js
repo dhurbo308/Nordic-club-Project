@@ -8,7 +8,6 @@ const page=()=>{
         <>
         <PricingHero/>
         <PricingDetails1/>
-        
         <ServiceReviewAndForm showBookingForm={true}/>
         </>
     )
