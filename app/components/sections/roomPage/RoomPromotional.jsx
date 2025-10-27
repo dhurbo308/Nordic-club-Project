@@ -64,7 +64,7 @@ const RoomPromotional = () => {
                         } lg:-mt-10`}
                 >
                     {(() => {
-                            const [amount, unit] = room.price.split("/"); // e.g., "50$" | "Night"
+                            const [amount, unit] = room.price.split("/"); // "50$" | "Night"
                             return (
                             <div className="flex items-baseline space-x-[3px] pb-2">
                                 <span className="text-[#B0814F] text-[19px] font-semibold leading-none tracking-wide">
