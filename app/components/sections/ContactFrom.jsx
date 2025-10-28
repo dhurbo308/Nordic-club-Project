@@ -4,10 +4,7 @@ import Container from '../common/Container'
 import Heading from '../common/Heading';
 import { HiOutlinePhoneArrowDownLeft } from "react-icons/hi2";
 import Flex from '../common/Flex';
-import Button from '../common/Button';
 import Star from '../common/Star';
-import SmollTitle from '../common/SmollTitle';
-//import BookingForm from "../forms/BookingForm";
 import dynamic from "next/dynamic";
 
 const BookingForm = dynamic(() => import("../forms/BookingForm"), {
@@ -33,32 +30,8 @@ const ContactFrom = ({ showBookingForm = false }) => {
               </div>
             </div>
         </div>
-        <div className="">
-          
-         <div className=" py-7 px-5 lg:w-[400px] absolute -bottom-0  right-100">
-          
-          {showBookingForm && (
-            <div className="absolute lg:right-[-420px] lg:top-[7px] bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6">
-              <SmollTitle className="text-secondary" smollText="ROOMS & SUITES" />
-              <Heading
-                className="text-2xl lg:text-3xl pb-3 text-textDark font-gilda"
-                text="Hotel Booking Form"
-                as="h4"
-              />
-              <BookingForm />
-            </div>
-          )}
-          {/* <form action="">
-            <input className='w-full mb-3 py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Check in' />
-            <input className='w-full mb-3 py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Check out' />
-            <div className="flex items-center justify-between">
-              <input className='w-[130px] lg:w-[165px] py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Adults' />
-            <input className='w-[130px] lg:w-[165px] py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Children' />
-            </div>
-            <Button className={'w-full py-2 bg-primary mt-6 tracking-widest'} btnText={"CHECK AVALLITY"}/>
-          </form> */}
-        </div>
-        </div>
+        
+        {showBookingForm && (<BookingForm/>)}
         </Flex>
         </Container>
     </div>
@@ -69,3 +42,12 @@ const ContactFrom = ({ showBookingForm = false }) => {
 export default ContactFrom
 
 
+{/* <form action="">
+            <input className='w-full mb-3 py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Check in' />
+            <input className='w-full mb-3 py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Check out' />
+            <div className="flex items-center justify-between">
+              <input className='w-[130px] lg:w-[165px] py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Adults' />
+            <input className='w-[130px] lg:w-[165px] py-3 px-5 bg-white focus:outline-0 placeholder:text-base placeholder:text-textDark placeholder:font-condensed' type="text" placeholder='Children' />
+            </div>
+            <Button className={'w-full py-2 bg-primary mt-6 tracking-widest'} btnText={"CHECK AVALLITY"}/>
+          </form> */}

@@ -140,7 +140,6 @@
 "use client";
 import React, { useState } from "react";
 import Container from "../common/Container";
-import { IoIosStar } from "react-icons/io";
 import Heading from "../common/Heading";
 import Button from "../common/Button";
 import Flex from "../common/Flex";
