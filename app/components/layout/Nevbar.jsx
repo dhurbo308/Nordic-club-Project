@@ -112,6 +112,7 @@ const Nevbar = () => {
         { name: "Team", path: "/pages/team" },
         { name: "Pricing", path: "/pages/pricing" },
         { name: "Careers", path: "/pages/careers" },
+        { name: "F.A.QS", path: "/pages/askedquestion" },
       ],
     },
 
@@ -136,7 +137,7 @@ const Nevbar = () => {
     { name: "RESTURENT", path: "/restaurant" },
     { name: "SPA", path: "/spa" },
     { name: "ABOUT", path: "/" },
-    { name: "CONTACT", path: "/" },
+    { name: "CONTACT", path: "/contact" },
   ];
 
   return (

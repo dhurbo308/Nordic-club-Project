@@ -59,7 +59,7 @@ const ContactFrom = ({ showBookingForm = false }) => {
           </form> */}
         </div>
         </div>
-          </Flex>
+        </Flex>
         </Container>
     </div>
     </>
