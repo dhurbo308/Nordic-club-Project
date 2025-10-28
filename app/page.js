@@ -9,12 +9,17 @@ import Service from "./components/sections/Service";
 import OurNews from "./components/sections/OurNews";
 import ContactFrom from "./components/sections/ContactFrom";
 import Pattner from "./components/sections/Pattner";
+import ExtraBookingForm from "./components/forms/ExtraBookingForm";
 
 
 export default function Home() {
   return (
     <div>
     <HomeHero/>
+    {/* Booking visible only on small screens */}
+      <div className="block bg-[#F8F5F0] lg:hidden px-3">
+        <ExtraBookingForm />
+      </div>
     <Luxury/>
     <Room/>
     <ExtraService bgColor="#ffffff"/>

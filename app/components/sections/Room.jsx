@@ -26,18 +26,18 @@ const Room = () => {
                 <SmollTitle className={'text-primary'} smollText={'The Cappa Luxury Hotel'}/>
                 <Title className={'py-2 text-textDark'} titleText={'Room & Suites'}/>
             </div>
-            <Flex className={''}>
+            <Flex className={'lg:flex-row flex-col'}>
                 {image.map((item, index)=>(
-                    <div className="w-[32%] relative" key={index}>
+                    <div className="w-full lg:w-[32%] relative lg:mt-0 mt-3" key={index}>
                     <Image className='w-full' src={item} alt={title[index]}/>
                     <Heading className='text-xs lg:text-[27px] text-white font-gilda absolute lg:bottom-10 lg:left-1/2 bottom-5 left-3 lg:-translate-x-1/2' text={title[index]} as={'h3'}/>
                 </div>
                 ))} 
                 
             </Flex>
-            <Flex className={'pt-6'}>
+            <Flex className={'lg:flex-row flex-col pt-6 '}>
                 {imageTwo.map((item, index)=>(
-                    <div className="w-[49%] relative" key={index}>
+                    <div className="w-full lg:w-[49%] relative lg:mt-0 mt-3" key={index}>
                     <Image className='w-full' src={item} alt={titleTwo[index]}/>
                     <Heading className='text-xs lg:text-[27px] text-white font-gilda absolute lg:bottom-10 lg:left-1/2 bottom-5 left-3 lg:-translate-x-1/2' text={titleTwo[index]} as={'h3'}/>
                 </div>
