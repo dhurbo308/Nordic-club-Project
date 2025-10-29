@@ -145,66 +145,109 @@
 
 // export default BookingRoom;
 
-import React  from "react";
+import React from "react";
 import Container from "../../common/Container";
-import Flex from "../../common/Flex";
-import Image from 'next/image'
-import bookingRoomOne from "@/public/images/bookingRoomOne.png"
-import bookingRoomTwo from "@/public/images/bookingRoomTwo.png"
-import bookingRoomThree from "@/public/images/bookingRoomThree.png"
-import bookingRoomFour from "@/public/images/bookingRoomFour.png"
-import bookingRoomFive from "@/public/images/bookingRoomFive.png"
-import roomFour from "@/public/images/roomFour.png"
-import roomFive from "@/public/images/roomFive.png"
+import Image from "next/image";
+import bookingRoomOne from "@/public/images/bookingRoomOne.png";
+import bookingRoomTwo from "@/public/images/bookingRoomTwo.png";
+import bookingRoomThree from "@/public/images/bookingRoomThree.png";
+import roomFour from "@/public/images/roomFour.png";
+import roomFive from "@/public/images/roomFive.png";
 import Heading from "../../common/Heading";
 import Button from "../../common/Button";
-import SmollTitle from "../../common/SmollTitle";
 
-const BookingRoom=()=>{
-  const image1=[bookingRoomOne,bookingRoomTwo,bookingRoomThree]
-  const image2=[roomFour, roomFive]
-  const amount1=["150$/NIGHT","200$/NIGHT","250$/NIGHT"]
-  const title1=["Junior room","Family room","Duble room"]
-  const title2=['Duble room',"Superiour room"]
-  const amount2=["200$/NIGHT", "150$/NIGHT"]
+const BookingRoom = () => {
+  const roomsRow1 = [
+    { img: bookingRoomOne, title: "Junior Room", price: "150$/NIGHT" },
+    { img: bookingRoomTwo, title: "Family Room", price: "200$/NIGHT" },
+    { img: bookingRoomThree, title: "Double Room", price: "250$/NIGHT" },
+  ];
+
+  const roomsRow2 = [
+    { img: roomFour, title: "Double Room", price: "200$/NIGHT" },
+    { img: roomFive, title: "Superior Room", price: "150$/NIGHT" },
+  ];
+
   return (
-    <>
-    <div className="bg-white py-24">
+    <section className="bg-white py-16 md:py-24 lg:py-28">
       <Container>
-        <div className="px-3">
-          <Flex className={'lg:flex-row flex-col'}>
-            {image1.map((item, index)=>(
-             <div key={index} className="w-full lg:w-[32%] relative pt-20 lg:pt-0">
-              <Image className="w-full" src={item} alt={title1[index]}/>
-              <Button btnText={'Book'} className={'absolute top-10 right-3 bg-transparent border border-white text-white text-xs font-gilda lg:text-sm font-semibold px-4 py-2 font-gilda hover:bg-primary hover:text-white transition-all duration-300 rotate-270'}>
-              </Button>
-              
-              <Heading className="text-xs lg:text-[27px] text-white font-gilda absolute lg:bottom-15 lg:left-1/4 bottom-8 left-3 lg:-translate-x-1/2" text={amount1[index]} as={'h6'}/>
-              <Heading className='text-xs lg:text-[27px] text-white font-gilda absolute lg:bottom-8 lg:left-1/4 bottom-5 left-3 lg:-translate-x-1/2' text={title1[index]} as={'h3'}/>
+        {/* --- FIRST ROW (3 ROOMS) --- */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-3 lg:px-0">
+          {roomsRow1.map((room, i) => (
+            <div
+              key={i}
+              className="relative overflow-hidden rounded-2xl group"
+            >
+              <Image
+                src={room.img}
+                alt={room.title}
+                className="w-full h-auto object-cover"
+                priority
+              />
 
-             </div> 
-            ))}
-          </Flex>
+              {/* Book Button */}
+              <Button
+                btnText="Book"
+                className="absolute top-4 right-4 md:top-6 md:right-6 bg-transparent border border-white text-white text-xs md:text-sm font-gilda px-4 py-2 rotate-270 hover:bg-primary hover:text-white transition-all duration-300"
+              />
+
+              {/* Price */}
+              <Heading
+                className="absolute bottom-10 left-5 md:left-8 text-white text-sm md:text-lg lg:text-[22px] font-gilda"
+                text={room.price}
+                as="h6"
+              />
+
+              {/* Title */}
+              <Heading
+                className="absolute bottom-4 left-5 md:left-8 text-white text-base md:text-xl lg:text-[27px] font-gilda"
+                text={room.title}
+                as="h3"
+              />
+            </div>
+          ))}
         </div>
 
-        <div className="px-2 mt-15">
-          <Flex className={'lg:flex-row '}>
-            {image2.map((item, index)=>(
-              <div className="w-[49%] relative" key={index}>
-                    <Image className='w-full' src={item} alt={title2[index]}/>
-                    <Button btnText={'Book'} className={'absolute top-10 right-3 bg-transparent border border-white text-white text-xs font-gilda lg:text-sm font-semibold px-4 py-2 font-gilda hover:bg-primary hover:text-white transition-all duration-300 rotate-270'}>
-                    </Button>
-                    <Heading className="text-xs lg:text-[27px] text-white font-gilda absolute lg:bottom-15 lg:left-1/4 bottom-8 left-3 lg:-translate-x-1/2" text={amount2[index]} as={'h6'}/>
-                     <Heading className='text-xs lg:text-[27px] text-white font-gilda absolute lg:bottom-8 lg:left-1/4 bottom-5 left-3 lg:-translate-x-1/2' text={title1[index]} as={'h3'}/>
-                </div>
-            ))}
-          </Flex>
+        {/* --- SECOND ROW (2 ROOMS) --- */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 px-3 lg:px-0">
+          {roomsRow2.map((room, i) => (
+            <div
+              key={i}
+              className="relative overflow-hidden rounded-2xl group"
+            >
+              <Image
+                src={room.img}
+                alt={room.title}
+                className="w-full h-auto object-cover"
+                priority
+              />
+
+              {/* Book Button */}
+              <Button
+                btnText="Book"
+                className="absolute top-4 right-4 md:top-6 md:right-6 bg-transparent border border-white text-white text-xs md:text-sm font-gilda px-4 py-2 rotate-270 hover:bg-primary hover:text-white transition-all duration-300"
+              />
+
+              {/* Price */}
+              <Heading
+                className="absolute bottom-10 left-5 md:left-8 text-white text-sm md:text-lg lg:text-[22px] font-gilda"
+                text={room.price}
+                as="h6"
+              />
+
+              {/* Title */}
+              <Heading
+                className="absolute bottom-4 left-5 md:left-8 text-white text-base md:text-xl lg:text-[27px] font-gilda"
+                text={room.title}
+                as="h3"
+              />
+            </div>
+          ))}
         </div>
       </Container>
+    </section>
+  );
+};
 
-    </div>
+export default BookingRoom;
 
-    </>
-  )
-}
-export default BookingRoom

@@ -195,15 +195,26 @@ const Client = ({ showBookingForm = false }) => {
                 </div>
               </div>
 
-              {/* Dots */}
-              <div className="flex items-center gap-x-2">
-                {[...Array(3)].map((_, i) => (
-                  <div
-                    key={i}
-                    className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"
-                  ></div>
-                ))}
-              </div>
+              {/* Dots (Always Centered & Responsive) */}
+                <div className="w-full flex justify-center items-center mt-6">
+                  <div className="flex items-center gap-x-2 md:gap-x-3 lg:gap-x-4">
+                    {[...Array(3)].map((_, i) => (
+                      <div
+                        key={i}
+                        className="
+                          w-2.5 h-2.5 
+                          md:w-3 md:h-3 
+                          lg:w-3.5 lg:h-3.5 
+                          rounded-full 
+                          border-2 border-yellow-500 
+                          hover:bg-yellow-500 
+                          transition-all duration-300
+                        "
+                      ></div>
+                    ))}
+                  </div>
+                </div>
+
             </div>
           </div>
 
