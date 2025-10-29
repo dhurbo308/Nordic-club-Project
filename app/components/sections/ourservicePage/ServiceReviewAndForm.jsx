@@ -18,7 +18,7 @@ const ServiceReviewAndForm = ({ showBookingForm = false }) => {
     <>
     <div className="bg-[url('/images/ServiceReviewAndForm.png')] py-40 bg-cover bg-no-repeat bg-center ">
         <Container>
-          <Flex className={'relative lg:flex-row flex-col'}>
+          <Flex className={'relative flex-col md:flex-row items-start md:items-center gap-10 px-3'}>
             <div className="lg:w-[50%] px-3">
               <Star/>
             <Heading className={'text-2xl text-white font-gilda py-5 pb-30 lg:pb-0 lg:w-[495px]'} text={'Each of our guest rooms feature a private bath, wi-fi, cable television and include full breakfast.'} as={'h3'}/>
@@ -35,8 +35,9 @@ const ServiceReviewAndForm = ({ showBookingForm = false }) => {
         
           
           {showBookingForm && (
-            
-              <BookingForm />
+                <div className="md:w-[90%] w-full md:flex md:justify-end">
+               <BookingForm />
+                </div>
             
           )}
           {/* <form action="">

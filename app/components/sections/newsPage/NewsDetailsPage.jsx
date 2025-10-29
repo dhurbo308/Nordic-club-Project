@@ -90,7 +90,7 @@ const NewsDetailsPage = () => {
 
         {/* ---------- FIRST FLEX SECTION ---------- */}
         <div className="px-3">
-          <Flex className="lg:flex-row flex-col">
+          <Flex className="lg:flex-row md:flex-row md:gap-2 flex-col">
             {image1.map((item, index) => (
               <div
                 key={index}
@@ -116,7 +116,7 @@ const NewsDetailsPage = () => {
 
         {/* ---------- SECOND FLEX SECTION ---------- */}
         <div className="px-3 mt-20">
-          <Flex className="lg:flex-row flex-col gap-4">
+          <Flex className="lg:flex-row md:flex-row md:gap-2 flex-col gap-4">
             {image2.map((item, index) => (
               <div
                 key={index}

@@ -58,7 +58,7 @@ const HomeHero = () => {
     <div className="w-full lg:pt-30 pb-12 lg:pb-15 bg-[url('/images/HomeHero.png')] bg-cover bg-center bg-no-repeat overflow-x-hidden">
       <Container>
         {/* Hero Content */}
-        <div className="lg:w-[800px] m-auto text-center py-55 lg:py-30">
+        <div className="m-auto text-center py-55 lg:py-30">
           <Star className={"justify-center"} />
           <SmollTitle
             className={"text-white py-5"}

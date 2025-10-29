@@ -19,7 +19,7 @@ const OurNews = () => {
         <div className="px-3">
         <SmollTitle className={'pt-5 text-primary'} smollText={'hotel blog'}/>
         <Title className={'text-white lg:pb-3'} titleText={'Our News'}/>
-       <Flex className={'lg:flex-row flex-col'}>
+       <Flex className={'lg:flex-row md:flex-row md:gap-2 sm:flex-row sm:gap-2 flex-col'}>
          {image.map((item, index)=>(
             <div key={index} className="w-full lg:w-[32%] relative pt-20 lg:pt-0">
             <Image className='w-full' src={item} alt={title[index]}/>

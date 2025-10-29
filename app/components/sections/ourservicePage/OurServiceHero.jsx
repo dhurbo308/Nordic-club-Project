@@ -8,9 +8,14 @@ const OurServiceHero = () => {
     <>
     <div className="py-50 h-[535px] bg-[url('/images/OurServiceHero.png')] bg-cover bg-center bg-no-repeat">
     <Container>
-        <div>
-         <SmollTitle className={'text-white py-5'} smollText={'Discover'}/>
-         <Title className="text-white" titleText="Our Services"/> 
+        <div className="
+            flex flex-col
+            items-center text-center 
+            md:items-start md:text-left
+            md:pl-12 lg:pl-24 xl:pl-40
+          ">
+         <SmollTitle className={'text-white text-sm md:text-base tracking-wider mb-2'} smollText={'Discover'}/>
+         <Title className="text-white text-3xl md:text-5xl lg:text-[46px] leading-snug" titleText="Our Services"/> 
         </div>
     </Container>    
     </div>
