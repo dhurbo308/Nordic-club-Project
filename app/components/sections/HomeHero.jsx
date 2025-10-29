@@ -85,7 +85,7 @@ const HomeHero = () => {
         
 
         {/* Booking Section */}
-        <div className="hidden lg:block">
+        <div className="hidden xl:block ">
           <ExtraBookingForm />
         </div>
         

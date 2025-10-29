@@ -160,66 +160,116 @@ const BookingForm = dynamic(() => import("../forms/BookingForm"), {
 
 const Client = ({ showBookingForm = false }) => {
   return (
-    <div className="bg-[url('/images/client.png')] pt-40 pb-20 relative">
+        <div className="bg-[url('/images/client.png')] bg-cover bg-center bg-no-repeat pt-40 pb-20 relative h-auto lg:h-[550]">
       <Container>
-        <div className="lg:w-[699px] m-auto px-3 lg:px-0 relative">
-          <SmollTitle className="text-white" smollText="Testimonials" />
-          <Title className="text-white" titleText="What Client's Say?" />
-          <Peragrap
-            className="text-white py-5"
-            peraText="Hotel dapibus asue metus the nec feusiate eraten miss hendreri net ve ante the lemon sanleo nectan feugiat erat hendrerit necuis ve ante otel inilla duiman at finibus viverra neca the sene on satien the miss drana inc fermen norttito sit space, mus nellentesque habitan."
-          />
+        <div className="flex flex-col lg:flex-row items-center lg:items-start justify-between relative lg:h-[520px] px-3 lg:px-0">
+          {/* LEFT: Testimonial content */}
+          <div className="lg:w-[55%]">
+            <SmollTitle className="text-white" smollText="Testimonials" />
+            <Title className="text-white" titleText="What Client's Say?" />
+            <Peragrap
+              className="text-white py-5"
+              peraText="Hotel dapibus asue metus the nec feusiate eraten miss hendreri net ve ante the lemon sanleo nectan feugiat erat hendrerit necuis ve ante otel inilla duiman at finibus viverra neca the sene on satien the miss drana inc fermen norttito sit space, mus nellentesque habitan."
+            />
 
-          {/* Client Info */}
-          <div className="flex items-end justify-between mt-5">
-            <div className="flex gap-x-3 items-center">
-              <Image src={jumes} alt="client" />
-              <div>
-                <div className="flex items-center text-yellow-500 gap-x-1">
-                  {[...Array(5)].map((_, i) => (
-                    <IoIosStar key={i} className="size-3" />
-                  ))}
+            {/* Client Info */}
+            <div className="flex items-end justify-between mt-5">
+              <div className="flex gap-x-3 items-center">
+                <Image src={jumes} alt="client" />
+                <div>
+                  <div className="flex items-center text-yellow-500 gap-x-1">
+                    {[...Array(5)].map((_, i) => (
+                      <IoIosStar key={i} className="size-3" />
+                    ))}
+                  </div>
+                  <Heading
+                    className="text-base text-white font-condensed"
+                    text="James Bond"
+                    as="h5"
+                  />
+                  <Heading
+                    className="text-[10px] text-white font-barlow"
+                    text="Guest review"
+                    as="h6"
+                  />
                 </div>
-                <Heading
-                  className="text-base text-white font-condensed"
-                  text="James Bond"
-                  as="h5"
-                />
-                <Heading
-                  className="text-[10px] text-white font-barlow"
-                  text="Guest review"
-                  as="h6"
-                />
               </div>
-            </div>
 
-            {/* Dots */}
-            <div className="flex items-center gap-x-2">
-              {[...Array(3)].map((_, i) => (
-                <div
-                  key={i}
-                  className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"
-                ></div>
-              ))}
+              {/* Dots */}
+              <div className="flex items-center gap-x-2">
+                {[...Array(3)].map((_, i) => (
+                  <div
+                    key={i}
+                    className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"
+                  ></div>
+                ))}
+              </div>
             </div>
           </div>
 
-          {/* Only show booking form when requested (on Restaurant page) */}
+          {/* RIGHT: Booking Form */}
           {showBookingForm && (
-            <div className="absolute lg:right-[-420px] lg:top-[7px] bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6">
-              <SmollTitle className="text-secondary" smollText="ROOMS & SUITES" />
-              <Heading
-                className="text-2xl lg:text-3xl pb-3 text-textDark font-gilda"
-                text="Hotel Booking Form"
-                as="h4"
-              />
-              <BookingForm />
+            <div className="lg:w-[40%] mt-10 lg:mt-52 flex justify-center lg:justify-end relative">
+              <div className="lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2">
+                <BookingForm variant="client" />
+              </div>
             </div>
           )}
         </div>
       </Container>
-    </div>
+    </div>  
   );
 };
 
 export default Client;
+
+//  <div className="bg-[url('/images/client.png')] pt-40 pb-20 relative ">
+//       <Container>
+//         <div className="lg:w-[699px] m-auto px-3 lg:px-0 relative">
+//           <SmollTitle className="text-white" smollText="Testimonials" />
+//           <Title className="text-white" titleText="What Client's Say?" />
+//           <Peragrap
+//             className="text-white py-5"
+//             peraText="Hotel dapibus asue metus the nec feusiate eraten miss hendreri net ve ante the lemon sanleo nectan feugiat erat hendrerit necuis ve ante otel inilla duiman at finibus viverra neca the sene on satien the miss drana inc fermen norttito sit space, mus nellentesque habitan."
+//           />
+
+//           {/* Client Info */}
+//           <div className="flex items-end justify-between mt-5">
+//             <div className="flex gap-x-3 items-center">
+//               <Image src={jumes} alt="client" />
+//               <div>
+//                 <div className="flex items-center text-yellow-500 gap-x-1">
+//                   {[...Array(5)].map((_, i) => (
+//                     <IoIosStar key={i} className="size-3" />
+//                   ))}
+//                 </div>
+//                 <Heading
+//                   className="text-base text-white font-condensed"
+//                   text="James Bond"
+//                   as="h5"
+//                 />
+//                 <Heading
+//                   className="text-[10px] text-white font-barlow"
+//                   text="Guest review"
+//                   as="h6"
+//                 />
+//               </div>
+//             </div>
+
+//             {/* Dots */}
+//             <div className="flex items-center gap-x-2">
+//               {[...Array(3)].map((_, i) => (
+//                 <div
+//                   key={i}
+//                   className="w-3.5 h-3.5 rounded-full border-2 border-yellow-500 hover:bg-yellow-500"
+//                 ></div>
+//               ))}
+//             </div>
+//           </div>
+
+//           {/* Only show booking form when requested (on Restaurant page) */}
+//           {showBookingForm && (<BookingForm variant="client" />)}
+
+//         </div>
+//       </Container>
+//     </div>

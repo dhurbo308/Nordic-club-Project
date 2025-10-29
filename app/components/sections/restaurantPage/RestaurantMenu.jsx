@@ -128,7 +128,7 @@ const RestaurantMenu = () => {
         </ul>
 
         {/* Menu Items */}
-        <Flex className="flex-col lg:flex-row lg:flex-wrap justify-between gap-8">
+        <Flex className="flex-col md:flex-row md:flex-wrap lg:flex-row lg:flex-wrap justify-between gap-8">
           {activeCategory.items.map((item, index) => (
             <div key={index} className="lg:w-[48%] py-2">
               <Flex className="border-dashed border-b border-primary py-1 justify-between">

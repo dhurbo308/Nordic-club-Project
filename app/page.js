@@ -16,8 +16,12 @@ export default function Home() {
   return (
     <div>
     <HomeHero/>
+      {/* Tablet view only */}
+    <div className="hidden md:block lg:hidden bg-[#F8F5F0] px-3">
+    <ExtraBookingForm />
+    </div>
     {/* Booking visible only on small screens */}
-      <div className="block bg-[#F8F5F0] lg:hidden px-3">
+      <div className="block bg-[#F8F5F0] md:hidden px-3">
         <ExtraBookingForm />
       </div>
     <Luxury/>

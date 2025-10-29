@@ -37,9 +37,9 @@ const ExtraBookingForm = () => {
 
   return (
     <div className="lg:mt-20">
-      <Flex className="flex-col lg:flex-row gap-2 justify-center items-center">
+      <Flex className="flex-col md:flex-wrap md:flex-row md:justify-center md:items-center lg:flex-row lg:justify-center lg:items-center gap-2">
         {/* Check In */}
-        <div className="relative bg-white w-full lg:w-[18%] p-4 hover:bg-primary group cursor-pointer mt-10 lg:mt-0">
+        <div className="relative bg-white w-full md:w-[48%] lg:w-[18%] p-4 hover:bg-primary group cursor-pointer mt-10 lg:mt-0">
           <Flex className="justify-between items-center">
             <DatePicker
               selected={checkIn}
@@ -54,7 +54,7 @@ const ExtraBookingForm = () => {
         </div>
 
         {/* Check Out */}
-        <div className="relative bg-white w-full lg:w-[18%] p-4 hover:bg-primary group cursor-pointer">
+        <div className="relative bg-white w-full md:w-[48%] lg:w-[18%] p-4 hover:bg-primary group cursor-pointer">
           <Flex className="justify-between items-center">
             <DatePicker
               selected={checkOut}
@@ -71,7 +71,7 @@ const ExtraBookingForm = () => {
         {/* Adults */}
         <div
           ref={adultMenuRef}
-          className="relative bg-white w-full lg:w-[18%] p-4 flex items-center justify-between hover:bg-primary group cursor-pointer"
+          className="relative bg-white w-full md:w-[30%] lg:w-[18%] p-4 flex items-center justify-between hover:bg-primary group cursor-pointer"
           onClick={() => setShowAdultMenu(!showAdultMenu)}
         >
           <Heading
@@ -101,7 +101,7 @@ const ExtraBookingForm = () => {
         {/* Children */}
         <div
           ref={childrenMenuRef}
-          className="relative bg-white w-full lg:w-[18%] p-4 flex items-center justify-between hover:bg-primary group cursor-pointer"
+          className="relative bg-white w-full md:w-[30%] lg:w-[18%] p-4 flex items-center justify-between hover:bg-primary group cursor-pointer"
           onClick={() => setShowChildrenMenu(!showChildrenMenu)}
         >
           <Heading
@@ -130,7 +130,7 @@ const ExtraBookingForm = () => {
 
         {/* Submit Button */}
         <div
-          className="bg-primary w-full lg:w-[18%] p-4 text-center hover:bg-primary group cursor-pointer"
+          className="bg-primary w-full md:w-[30%] lg:w-[18%] p-4 text-center hover:bg-primary group cursor-pointer"
           onClick={handleSubmit}
         >
           <Heading

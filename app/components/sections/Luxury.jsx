@@ -17,7 +17,7 @@ const Luxury = () => {
     <>
     <div style={{ backgroundColor: luxuryBgColor }} className="lg:py-50 py-15 px-3">
         <Container>
-            <Flex className={'lg:flex-row flex-col'}>
+            <Flex className={'md:flex-row sm:flex-row lg:flex-row flex-col'}>
                 <div className="lg:w-[50%]">
                     <Star/>
                     <SmollTitle className={'text-secondary py-3'} smollText={'The Cappa Luxury Hotel'}/>

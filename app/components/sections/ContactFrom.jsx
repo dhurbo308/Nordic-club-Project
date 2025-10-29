@@ -31,7 +31,8 @@ const ContactFrom = ({ showBookingForm = false }) => {
             </div>
         </div>
         
-        {showBookingForm && (<BookingForm/>)}
+        {showBookingForm && (<BookingForm variant="contact" />)}
+
         </Flex>
         </Container>
     </div>

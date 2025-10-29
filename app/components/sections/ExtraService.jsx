@@ -103,7 +103,7 @@ const ExtraService = ({ bgColor }) => {
   return (
     <div style={{ backgroundColor: bgColor || ExtraServiceBgColor }} className="py-20">
       <Container>
-        <Flex className={'lg:flex-row flex-col gap-y-4'}>
+        <Flex className={'lg:flex-row md:flex-row md:gap-1 flex-col gap-y-4'}>
           <div className="bg-black lg:w-[32%] py-7 px-4">
             <SmollTitle className={'text-primary'} smollText={'Best Prices'} />
             <Title className={'text-white'} titleText={'Extra Services'} />

@@ -90,6 +90,7 @@ import Flex from "../common/Flex";
 import Link from "next/link";
 import Image from "next/image";
 import logo from "@/public/images/logo.png";
+import NCCDLogo from "@/public/images/NCCDLogo.png"
 import { MdOutlineMenu, MdOutlineClear } from "react-icons/md";
 
 const Nevbar = () => {
@@ -147,7 +148,7 @@ const Nevbar = () => {
         <div className="hidden lg:block">
           <Flex>
             <div>
-              <Image src={logo} alt="logo.png" />
+              <Image className="h-[58] w-[81]" src={NCCDLogo} alt="logo.png" />
             </div>
 
             <ul className="flex items-center gap-x-7">
@@ -185,7 +186,7 @@ const Nevbar = () => {
         <div className="lg:hidden p-3">
           <Flex>
             <div>
-              <Image className="size-10" src={logo} alt="logo.png" />
+              <Image className="size-10" src={NCCDLogo} alt="logo.png" />
             </div>
 
             {!mobileMenu ? (
