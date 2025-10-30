@@ -139,7 +139,7 @@ const BookingForm = ({ variant = "contact" }) => {
   const wrapperClasses =
     variant === "contact"
       ? "w-full flex justify-center lg:mr-80 mt-10 lg:mt-0 relative"
-      : "w-full flex justify-center"; // adjusted for restaurant page
+      : "w-full flex justify-center lg:mt-100 "; // adjusted for restaurant page
 
   const formBoxClasses =
     variant === "contact"

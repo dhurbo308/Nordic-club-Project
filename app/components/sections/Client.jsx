@@ -162,7 +162,7 @@ const Client = ({ showBookingForm = false }) => {
   return (
         <div className="bg-[url('/images/client.png')] bg-cover bg-center bg-no-repeat pt-40 pb-20 relative h-auto lg:h-[550]">
       <Container>
-        <div className="flex flex-col lg:flex-row items-center lg:items-start justify-between relative lg:h-[520px] px-3 lg:px-0">
+        <div className="flex flex-col md:flex-row items-center md:items-start justify-between relative md:h-[520px] px-3 md:px-0">
           {/* LEFT: Testimonial content */}
           <div className="lg:w-[55%]">
             <SmollTitle className="text-white" smollText="Testimonials" />
@@ -219,13 +219,22 @@ const Client = ({ showBookingForm = false }) => {
           </div>
 
           {/* RIGHT: Booking Form */}
-          {showBookingForm && (
-            <div className="lg:w-[40%] mt-10 lg:mt-52 flex justify-center lg:justify-end relative">
-              <div className="lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2">
+          {/* {showBookingForm && (
+            <div className="lg:w-[40%] mt-10 lg:mt-52 flex justify-center lg:justify-end relative ">
+              <div className="lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2 ">
                 <BookingForm variant="client" />
               </div>
             </div>
-          )}
+          )} */}
+
+            {showBookingForm && (
+              <div className="md:w-[90%] mt-10 md:mt-0 flex justify-center md:justify-end relative">
+                <div className="md:static lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2">
+                  <BookingForm variant="client" />
+                </div>
+              </div>
+            )}
+
         </div>
       </Container>
     </div>  

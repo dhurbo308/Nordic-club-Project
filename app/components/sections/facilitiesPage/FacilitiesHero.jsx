@@ -7,7 +7,11 @@ const FacilitiesHero=()=>{
         <>
         <div className="py-50 bg-[url('/images/FacilitiesHero.png')] bg-cover bg-center bg-no-repeat"> 
             <Container>
-        <div>
+        <div className="
+            flex flex-col
+            items-center text-center 
+            md:items-start md:text-left
+            md:pl-12 lg:pl-24 xl:pl-40">
          <SmollTitle className={'text-white py-5'} smollText={'Other service'}/>
          <Title className="text-white" titleText="Hotel facilities"/> 
         </div>
