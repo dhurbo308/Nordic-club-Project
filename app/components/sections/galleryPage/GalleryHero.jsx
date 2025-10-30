@@ -12,7 +12,7 @@ const GalleryHero = () => {
             flex flex-col
             items-center text-center 
             md:items-start md:text-left 
-            md:pl-12 lg:pl-24 xl:pl-40">
+            md:pl-12 lg:pl-24 xl:pl-15">
          <SmollTitle className={'text-white py-5 text-lg'} smollText={'Images & Videos'}/>
          <Title className="text-white text-5xl" titleText="Our Gallery"/> 
         </div>

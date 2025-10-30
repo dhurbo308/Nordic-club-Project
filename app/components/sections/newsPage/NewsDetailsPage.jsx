@@ -179,3 +179,5 @@ const NewsDetailsPage = () => {
 export default NewsDetailsPage
 
 
+
+

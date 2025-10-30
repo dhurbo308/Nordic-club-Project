@@ -35,7 +35,7 @@ const ServiceReviewAndForm = ({ showBookingForm = false }) => {
         
           
           {showBookingForm && (
-                <div className="md:w-[90%] w-full md:flex md:justify-end">
+                <div className="md:w-[90%] w-full lg:mb-60 md:flex md:justify-end">
                <BookingForm />
                 </div>
             

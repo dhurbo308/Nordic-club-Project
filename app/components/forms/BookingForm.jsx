@@ -201,7 +201,7 @@ const BookingForm = ({ variant = "contact" }) => {
               onChange={(e) =>
                 setFormData({ ...formData, children: e.target.value })
               }
-              className="w-full sm:w-1/2 py-3 px-5 bg-white focus:outline-0 text-base text-textDark font-condensed"
+              className="w-full sm:w-1/2 py-3 px-5 bg-white focus:outline-0 text-base text-textDark font-condensed "
             >
               <option value="">Children</option>
               {[...Array(4)].map((_, i) => (

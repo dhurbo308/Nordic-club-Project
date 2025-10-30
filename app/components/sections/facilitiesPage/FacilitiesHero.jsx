@@ -11,7 +11,7 @@ const FacilitiesHero=()=>{
             flex flex-col
             items-center text-center 
             md:items-start md:text-left
-            md:pl-12 lg:pl-24 xl:pl-40">
+            md:pl-12 lg:pl-24 xl:pl-15">
          <SmollTitle className={'text-white py-5'} smollText={'Other service'}/>
          <Title className="text-white" titleText="Hotel facilities"/> 
         </div>

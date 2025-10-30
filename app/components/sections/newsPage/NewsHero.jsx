@@ -35,20 +35,20 @@ const NewsHero = () => {
             flex flex-col
             items-center text-center 
             md:items-start md:text-left
-            md:pl-12 lg:pl-24 xl:pl-40
+            md:pl-12 lg:pl-24 xl:pl-15
           "
         >
           
 
           {/* Small Subtitle */}
           <SmollTitle
-            className="text-white text-sm md:text-base tracking-wider mb-2"
+            className="text-white text-lg md:text-base tracking-wider mb-2"
             smollText="Hotel blog"
           />
 
           {/* Main Title */}
           <Title
-            className="text-white text-3xl md:text-5xl lg:text-[46px] leading-snug"
+            className="text-white text-5xl md:text-5xl lg:text-[46px] leading-snug"
             titleText="Our News"
           />
         </div>
