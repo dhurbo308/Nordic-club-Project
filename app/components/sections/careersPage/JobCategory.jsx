@@ -166,7 +166,7 @@ const JobCategory = () => {
         <div className="space-y-8">
           {jobData.map((job, index) => (
             <Link
-              href={`/careers/${job.slug}`}
+              href={`/contact`}
               key={index}
               className="group block border-b border-[#c5b8a5]/40 pb-6 px-4 lg:px-6 rounded-lg transition-all duration-300 hover:bg-[#f7f4ef] hover:-translate-y-1 hover:shadow-md"
             >
