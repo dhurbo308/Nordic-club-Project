@@ -32,10 +32,12 @@ const ContactFrom = ({ showBookingForm = false }) => {
         </div>
         
         {showBookingForm && (
-          <div className="md:w-[90%] w-full md:flex md:justify-end">
-            <BookingForm variant="contact" />
+          <div className="md:w-[90%] w-full md:flex md:justify-end relative">
+            <div className="md:static lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2">
+              <BookingForm variant="contact" />
+            </div>
+            
           </div>
-          
           )}
 
         </Flex>
