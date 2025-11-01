@@ -36,7 +36,7 @@ const ExtraBookingForm = () => {
   };
 
   return (
-    <div className="lg:mt-20">
+    <div className="lg:mb-20">
       <Flex className="flex-col md:flex-wrap md:flex-row md:justify-center md:items-center lg:flex-row lg:justify-center lg:items-center gap-2">
         {/* Check In */}
         <div className="relative bg-white w-full md:w-[48%] lg:w-[18%] p-4 hover:bg-primary group cursor-pointer mt-10 lg:mt-0">

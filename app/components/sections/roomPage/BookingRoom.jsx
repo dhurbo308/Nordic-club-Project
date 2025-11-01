@@ -176,12 +176,12 @@ const BookingRoom = () => {
           {roomsRow1.map((room, i) => (
             <div
               key={i}
-              className="relative overflow-hidden rounded-2xl group"
+              className="relative overflow-hidden group"
             >
               <Image
                 src={room.img}
                 alt={room.title}
-                className="w-full h-auto object-cover"
+                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
                 priority
               />
 
@@ -213,12 +213,12 @@ const BookingRoom = () => {
           {roomsRow2.map((room, i) => (
             <div
               key={i}
-              className="relative overflow-hidden rounded-2xl group"
+              className="relative overflow-hidden group"
             >
               <Image
                 src={room.img}
                 alt={room.title}
-                className="w-full h-auto object-cover"
+                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
                 priority
               />
 
