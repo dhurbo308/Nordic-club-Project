@@ -39,7 +39,7 @@ const ExtraBookingForm = () => {
     <div className="lg:mb-20">
       <Flex className="flex-col md:flex-wrap md:flex-row md:justify-center md:items-center lg:flex-row lg:justify-center lg:items-center gap-2">
         {/* Check In */}
-        <div className="relative bg-white w-full md:w-[48%] lg:w-[18%] p-4 hover:bg-primary group cursor-pointer mt-10 lg:mt-0">
+        <div className="relative bg-white w-full md:w-[45%] lg:w-[18%] p-4 hover:bg-primary group cursor-pointer mt-10 lg:mt-0">
           <Flex className="justify-between items-center">
             <DatePicker
               selected={checkIn}
@@ -54,7 +54,7 @@ const ExtraBookingForm = () => {
         </div>
 
         {/* Check Out */}
-        <div className="relative bg-white w-full md:w-[48%] lg:w-[18%] p-4 hover:bg-primary group cursor-pointer">
+        <div className="relative bg-white w-full md:w-[45%] md:mt-9 lg:mt-0 lg:w-[18%] p-4 hover:bg-primary group cursor-pointer">
           <Flex className="justify-between items-center">
             <DatePicker
               selected={checkOut}
@@ -130,7 +130,7 @@ const ExtraBookingForm = () => {
 
         {/* Submit Button */}
         <div
-          className="bg-primary w-full md:w-[30%] lg:w-[18%] p-4 text-center hover:bg-primary group cursor-pointer"
+          className="bg-primary w-full md:w-[30%] lg:w-[18%] p-4 text-center hover:bg-black/90 group cursor-pointer"
           onClick={handleSubmit}
         >
           <Heading

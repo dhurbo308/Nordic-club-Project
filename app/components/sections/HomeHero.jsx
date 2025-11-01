@@ -211,7 +211,7 @@ const slides = [
     image: "/images/FacilitiesHero.png",
     subtitle: "Where comfort meets class",
     title: "ENJOY THE BEST MOMENT OF YOUR LIFE",
-    buttonText: "EXPLORE OUR ROOMS",
+    buttonText: "ROOMS & SUITES",
     buttonLink: "/roomes",
   },
   {
@@ -219,7 +219,7 @@ const slides = [
     subtitle: "Unique place to relax & enjoy",
     title: "ENJOY A LUXURY EXPERIENCE",
     buttonText: "BOOK NOW",
-    buttonLink: "/contact",
+    buttonLink: "/roomes/room1",
   },
 ];
 
@@ -230,14 +230,14 @@ const HomeHero = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % slides.length);
-    }, 3000);
+    }, 5000);
     return () => clearInterval(interval);
   }, []);
 
   const currentSlide = slides[currentIndex];
 
   return (
-    <div className="relative w-full lg:pt-15 pb-12 lg:pb-12 overflow-hidden">
+    <div className="relative w-full lg:pt-15 pb-12 lg:pb-15 overflow-x-hidden">
       {/* Background Slider */}
       <AnimatePresence mode="wait">
         <motion.div

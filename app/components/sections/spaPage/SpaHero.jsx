@@ -26,4 +26,3 @@ const SpaHero = () => {
 
 export default SpaHero
 
-// 

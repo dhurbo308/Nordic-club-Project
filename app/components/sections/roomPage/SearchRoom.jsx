@@ -368,7 +368,7 @@ const SearchRoom = () => {
             <div className="w-full sm:w-auto lg:ml-auto">
               <button
                 type="submit"
-                className="w-full sm:w-auto bg-[#AB8A62] text-white font-condensed uppercase tracking-widest py-3 px-6 hover:opacity-95 transition"
+                className="w-full sm:w-auto bg-[#AB8A62] text-white font-condensed uppercase tracking-widest py-3 px-6 hover:bg-black/90 hover:opacity-95 transition"
               >
                 Check In
               </button>

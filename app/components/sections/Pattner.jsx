@@ -47,7 +47,7 @@ const Pattner = () => {
     >
       <Container>
         {/* Outer box defines visible area */}
-        <div className="relative overflow-hidden w-full max-w-[700px]  h-[100px] sm:h-[120px] md:h-[140px] flex items-center justify-center">
+        <div className="relative overflow-hidden  w-full max-w-[800px]  h-[100px] sm:h-[120px] md:h-[40px] flex items-center justify-center">
           {/* The moving row */}
           <div className="flex w-max animate-conveyor gap-x-8 sm:gap-x-10 items-center">
             {[...partners, ...partners].map((item, index) => (

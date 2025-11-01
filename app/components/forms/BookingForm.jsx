@@ -258,8 +258,8 @@ const BookingForm = ({ variant = "contact" }) => {
 
   const formBoxClasses =
     variant === "contact"
-      ? "bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6 rounded-lg lg:absolute lg:top-[7px]"
-      : "bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6 rounded-lg";
+      ? "bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6  lg:absolute lg:top-[7px]"
+      : "bg-[#f6f2ed] shadow-lg w-full max-w-[400px] p-6 ";
 
   return (
     <div className={wrapperClasses}>
@@ -390,7 +390,7 @@ const BookingForm = ({ variant = "contact" }) => {
 
           <Button
             type="submit"
-            className="w-full py-3 bg-primary mt-3 tracking-widest"
+            className="w-full py-3 bg-primary mt-3 tracking-widest hover:bg-black/90 duration-100"
             btnText="CHECK AVAILABILITY"
           />
         </form>

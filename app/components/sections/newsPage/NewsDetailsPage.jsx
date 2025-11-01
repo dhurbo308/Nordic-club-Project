@@ -94,9 +94,9 @@ const NewsDetailsPage = () => {
             {image1.map((item, index) => (
               <div
                 key={index}
-                className="w-full lg:w-[32%] relative pt-20 lg:pt-0"
+                className="w-full lg:w-[32%] relative pt-20 lg:pt-0 "
               >
-                <Image className="w-full" src={item} alt={title1[index]} />
+                <Image className="w-full hover:scale-105 transition-transform duration-500" src={item} alt={title1[index]} />
                 <div className="bg-white w-[250px] p-5 absolute -bottom-30 left-1/2 -translate-1/2">
                   <Heading
                     className="text-xs text-primary font-condensed tracking-letter uppercase pb-1"
@@ -122,7 +122,7 @@ const NewsDetailsPage = () => {
                 key={index}
                 className="w-full lg:w-[32%] relative pt-20 lg:pt-0"
               >
-                <Image className="w-full" src={item} alt={title2[index]} />
+                <Image className="w-full hover:scale-105 transition-transform duration-500" src={item} alt={title2[index]} />
                 <div className="bg-white w-[250px] p-5 absolute -bottom-30 left-1/2 -translate-1/2">
                   <Heading
                     className="text-xs text-primary font-condensed tracking-letter uppercase pb-1"
