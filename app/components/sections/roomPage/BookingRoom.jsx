@@ -155,17 +155,20 @@ import roomFour from "@/public/images/roomFour.png";
 import roomFive from "@/public/images/roomFive.png";
 import Heading from "../../common/Heading";
 import Button from "../../common/Button";
+import Link from "next/link";
+import { FaArrowRightLong } from "react-icons/fa6";
+
 
 const BookingRoom = () => {
   const roomsRow1 = [
-    { img: bookingRoomOne, title: "Junior Room", price: "150$/NIGHT" },
-    { img: bookingRoomTwo, title: "Family Room", price: "200$/NIGHT" },
-    { img: bookingRoomThree, title: "Double Room", price: "250$/NIGHT" },
+    { img: bookingRoomOne, title: "Junior Room", price: "150$/NIGHT" ,detailsLink:"/roomes" },
+    { img: bookingRoomTwo, title: "Family Room", price: "200$/NIGHT",detailsLink:"/roomes" },
+    { img: bookingRoomThree, title: "Double Room", price: "250$/NIGHT",detailsLink:"/roomes" },
   ];
 
   const roomsRow2 = [
-    { img: roomFour, title: "Double Room", price: "200$/NIGHT" },
-    { img: roomFive, title: "Superior Room", price: "150$/NIGHT" },
+    { img: roomFour, title: "Double Room", price: "200$/NIGHT", detailsLink:"/roomes" },
+    { img: roomFive, title: "Superior Room", price: "150$/NIGHT", detailsLink:"/roomes" },
   ];
 
   return (
@@ -181,16 +184,37 @@ const BookingRoom = () => {
               <Image
                 src={room.img}
                 alt={room.title}
-                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
+                className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
                 priority
               />
+                {/* Overlay    */}
+                  <div
+                      className="
+                        absolute inset-0 
+                        bg-black/20 
+                        flex flex-col  justify-end 
+                        pb-5
+                        transition-opacity duration-500
+                       opacity-100 sm:opacity-0 sm:group-hover:opacity-100"
+                  >
+                   
+                   <div className=" flex flex-row justify-end" >
+                    <Link href={room.detailsLink}>
+                    
+                    <div className=" hover:text-primary">DETAILS  </div>
+                    <FaArrowRightLong className=" text-white hover:text-primary"/> 
+                    </Link>
+                   </div>
+                             
+                  </div>
 
+              <Link href={"/roomes/room2"}>
               {/* Book Button */}
               <Button
                 btnText="Book"
                 className="absolute top-4 right-4 md:top-6 md:right-6 bg-transparent border border-white text-white text-xs md:text-sm font-gilda px-4 py-2 rotate-270 hover:bg-primary hover:text-white transition-all duration-300"
               />
-
+              </Link>
               {/* Price */}
               <Heading
                 className="absolute bottom-10 left-5 md:left-8 text-white text-sm md:text-lg lg:text-[22px] font-gilda"
@@ -218,15 +242,36 @@ const BookingRoom = () => {
               <Image
                 src={room.img}
                 alt={room.title}
-                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
+                className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
                 priority
               />
 
+              {/* Overlay    */}
+                  <div
+                      className="
+                        absolute inset-0 
+                        bg-black/20 
+                        flex flex-col  justify-end 
+                        pb-5
+                        transition-opacity duration-500
+                       opacity-100 sm:opacity-0 sm:group-hover:opacity-100"
+                  >
+                   
+                   <div className=" flex flex-row justify-end" >
+                    <Link href={room.detailsLink}>
+                     <div className="hover:text-primary">DETAILS </div>
+                     <FaArrowRightLong className="text-white hover:text-primary"/>
+                     </Link>
+                   </div>            
+                  </div>
+
               {/* Book Button */}
+              <Link href={"/roomes/room2"}>
               <Button
                 btnText="Book"
                 className="absolute top-4 right-4 md:top-6 md:right-6 bg-transparent border border-white text-white text-xs md:text-sm font-gilda px-4 py-2 rotate-270 hover:bg-primary hover:text-white transition-all duration-300"
               />
+              </Link>
 
               {/* Price */}
               <Heading

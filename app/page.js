@@ -10,6 +10,7 @@ import OurNews from "./components/sections/OurNews";
 import ContactFrom from "./components/sections/ContactFrom";
 import Pattner from "./components/sections/Pattner";
 import ExtraBookingForm from "./components/forms/ExtraBookingForm";
+import HotelFacilities from "./components/sections/aboutPage/HotelFacilities";
 
 
 export default function Home() {
@@ -28,6 +29,7 @@ export default function Home() {
     <Room/>
     <ExtraService bgColor="#ffffff"/>
     <Promotional/>
+    <HotelFacilities/> 
     <Client/>
     <Service/>
     <OurNews/>

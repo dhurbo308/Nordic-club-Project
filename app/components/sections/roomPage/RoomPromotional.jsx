@@ -215,10 +215,21 @@ const RoomPromotional = () => {
                     peraText={room.desc}
                   />
                   <div className="flex justify-end">
-                    <Button
-                      className="bg-[#B0814F] text-white px-8 py-2 text-sm uppercase tracking-wide hover:bg-transparent hover:text-[#B0814F] hover:border-[#B0814F] border transition-all duration-300"
-                      btnText="Learn More"
-                    />
+                    {/* <Button
+                      className="bg-[#B0814F] text-white px-8 py-2 text-sm uppercase tracking-wide hover:bg-black/90 hover:text-white hover:border-[#B0814F] border transition-all duration-300"
+                      btnText="Book now"
+                    /> */}
+                    <button
+                        onClick={() => {
+                          const section = document.getElementById("search-room");
+                          if (section) {
+                            section.scrollIntoView({ behavior: "smooth" });
+                          }
+                        }}
+                        className="bg-[#B0814F] text-white px-8 py-2 text-sm uppercase w-[55%] md:w-[25%] lg:w-[35%]  hover:bg-black/90 hover:text-white hover:border-[#B0814F] border transition-all duration-300"
+                      >
+                        Book now
+                    </button>
                   </div>
                 </motion.div>
 

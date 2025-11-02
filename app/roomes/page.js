@@ -3,18 +3,16 @@ import RoomAndSuiteHero from '../components/sections/roomPage/RoomAndSuiteHero'
 import Pattner from '../components/sections/Pattner'
 import ContactFrom from '../components/sections/ContactFrom'
 import ExtraService from '../components/sections/ExtraService'
-import SearchRoom from '../components/sections/roomPage/SearchRoom'
-import RoomPromotional from '../components/sections/roomPage/RoomPromotional'
-
+import RoomDetailsHero from '../components/sections/roomPage/RoomDetailsHero'
+import RoomDetails from '../components/sections/roomPage/RoomDetails'
 
 const page = () => {
   return (
     <>
-    <RoomAndSuiteHero/>
-    <RoomPromotional/>
-    <SearchRoom/>
-    <ExtraService bgColor="#000000"/>
-    <ContactFrom/>
+    <RoomDetailsHero/>
+    <RoomDetails/>
+    <ExtraService bgColor="#fbfbfbff"/>
+    <ContactFrom showBookingForm={true}/>
     <Pattner/>
     </>
   )

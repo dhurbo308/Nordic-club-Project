@@ -259,7 +259,7 @@ const SearchRoom = () => {
   const [selectedChild, setSelectedChild] = useState(childrenOptions[0]);
 
   return (
-    <div style={{ backgroundColor: SearchRoomBgColor }} className="lg:py-10 pt-20">
+    <div id="search-room" style={{ backgroundColor: SearchRoomBgColor }} className="lg:py-10 pt-20">
       <Container>
         {/* Titles */}
         <div className="max-w-[820px] mr-5 text-left mb-8">
