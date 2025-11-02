@@ -71,4 +71,17 @@ body {
   animation-play-state: paused;
 }
 
+/* meet the team */
+.swiper-pagination-bullet {
+  background-color: #333 !important;
+  opacity: 0.6;
+}
+.swiper-pagination-bullet-active {
+  background-color: #eab308 !important; /* yellow accent */
+  opacity: 1;
+}
 
+.swiper-pagination {
+  bottom: -5px !important; /* Change this value to move up or down */
+  text-align: center !important; /* Center them horizontally */
+}

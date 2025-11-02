@@ -225,6 +225,7 @@
 
 // export default BookingForm;
 
+//Final BookingForm without calender image
 "use client";
 import React, { useState, Fragment } from "react";
 import { Listbox, Transition } from "@headlessui/react";
@@ -234,6 +235,7 @@ import "react-datepicker/dist/react-datepicker.css";
 import Button from "../common/Button";
 import SmollTitle from "../common/SmollTitle";
 import Heading from "../common/Heading";
+import calender from "@/public/images/calender.png";
 
 const adultsOptions = ["1Adult", "2Adults", "3Adults", "4Adults"];
 const childrenOptions = ["Children", "1 Child", "2 Children", "3 Children"];
@@ -283,6 +285,7 @@ const BookingForm = ({ variant = "contact" }) => {
               className="w-full py-3 px-5 bg-white text-base text-textDark font-condensed focus:outline-0"
             />
           </div>
+          
 
           <div className="relative">
             <DatePicker
@@ -400,4 +403,6 @@ const BookingForm = ({ variant = "contact" }) => {
 };
 
 export default BookingForm;
+
+
 

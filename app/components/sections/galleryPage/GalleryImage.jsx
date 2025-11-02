@@ -96,7 +96,7 @@ const GalleryImage = () => {
       {images.map((item, index) => (
         <div
           key={index}
-          className="relative overflow-hidden rounded-xl shadow-md hover:shadow transition-shadow duration-300"
+          className="relative overflow-hidden shadow-md hover:shadow transition-shadow duration-300"
         >
           <Image
             src={item}

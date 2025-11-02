@@ -287,7 +287,7 @@ const ContactContent = () => {
 
               <button
                 type="submit"
-                className="bg-[#b49374] text-white px-8 py-3 text-sm hover:bg-[#a17f60] transition-all duration-300 font-gilda"
+                className="bg-[#b49374] text-white px-8 py-3 text-sm hover:bg-black transition-all duration-300 font-gilda"
               >
                 SEND MESSAGE
               </button>
@@ -313,7 +313,7 @@ const ContactContent = () => {
           allowFullScreen=""
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          className="w-full h-[250px] md:h-[400px] lg:h-[496px] rounded-2xl shadow-lg"
+          className="w-full h-[250px] md:h-[400px] lg:h-[496px] shadow-lg"
         ></iframe>
       </div>
 

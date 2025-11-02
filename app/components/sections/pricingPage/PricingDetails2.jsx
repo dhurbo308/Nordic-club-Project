@@ -65,7 +65,7 @@ const PricingDetails2 = () => {
             {PricingImageCollection.map((item, index) => (
               <div
                 key={index}
-                className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300"
+                className="relative overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300"
               >
                 <Image
                   src={item}

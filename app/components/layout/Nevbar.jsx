@@ -294,7 +294,7 @@ const Nevbar = () => {
     },
     { name: "RESTURENT", path: "/restaurant" },
     { name: "SPA", path: "/spa" },
-    { name: "ABOUT", path: "/" },
+    { name: "ABOUT", path: "/about" },
     { name: "CONTACT", path: "/contact" },
   ];
 
