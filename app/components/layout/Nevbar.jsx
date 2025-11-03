@@ -473,14 +473,14 @@ import Link from "next/link";
 import Image from "next/image";
 import NCCDLogo from "@/public/images/NCCDLogo.png";
 import { MdOutlineMenu, MdOutlineClear } from "react-icons/md";
-import { usePathname } from "next/navigation"; // 🧭 Import to get current route
+import { usePathname } from "next/navigation"; //  Import to get current route
 
 const Nevbar = () => {
   const [mobileMenu, setMobileMenu] = useState(false);
   const [openDropdown, setOpenDropdown] = useState(null);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  const pathname = usePathname(); // 🔹 Detect current URL path
+  const pathname = usePathname(); //  Detect current URL path
 
   const handleMobileBtn = () => setMobileMenu(!mobileMenu);
 
@@ -515,7 +515,11 @@ const Nevbar = () => {
     },
     {
       name: "NEWS",
-      dropdown: [{ name: "Latest News", path: "/news/latestnews" }],
+      dropdown: [
+        { name: "News 1", path: "/news/news1" },
+        { name: "News 2", path: "/news/news2" }
+
+      ],
     },
     { name: "RESTURENT", path: "/restaurant" },
     { name: "SPA", path: "/spa" },

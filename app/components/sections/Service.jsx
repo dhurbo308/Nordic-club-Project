@@ -237,7 +237,7 @@ const Service = () => {
               peraText="Restaurant inilla duiman at elit finibus viverra nec a lacus themo the nesudea seneoice misuscipit non sagie..."
             />
             <Link href="/restaurant">
-              <Button className="bg-primary px-6 py-2 hover:bg-transparent hover:text-primary hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
+              <Button className="bg-primary px-6 py-2 hover:bg-black/90 hover:text-white hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
             </Link>
           </motion.div>
         </Flex>
@@ -275,7 +275,7 @@ const Service = () => {
               peraText="Relax and unwind at our Spa Center. Offering the best treatments to refresh your mind and body."
             />
             <Link href="/spa">
-              <Button className="bg-primary px-6 py-2 hover:bg-transparent hover:text-primary hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
+              <Button className="bg-primary px-6 py-2 hover:bg-black/90 hover:text-white hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
             </Link>
           </motion.div>
         </Flex>
@@ -313,7 +313,7 @@ const Service = () => {
               peraText="Stay fit during your stay! Our gym features modern equipment and a relaxing atmosphere."
             />
             <Link href="/">
-              <Button className="bg-primary px-6 py-2 hover:bg-transparent hover:text-primary hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
+              <Button className="bg-primary px-6 py-2 hover:bg-black/90 hover:text-white hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
             </Link>
           </motion.div>
         </Flex>
@@ -351,7 +351,7 @@ const Service = () => {
               peraText="Dive into luxury! Enjoy a relaxing swim or a session at our fully-equipped health club."
             />
             <Link href="/">
-              <Button className="bg-primary px-6 py-2 hover:bg-transparent hover:text-primary hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
+              <Button className="bg-primary px-6 py-2 hover:bg-black/90 hover:text-white hover:border-primary border transition-all duration-300" btnText="LEARN MORE" />
             </Link>
           </motion.div>
         </Flex>
