@@ -235,7 +235,7 @@ import "react-datepicker/dist/react-datepicker.css";
 import Button from "../common/Button";
 import SmollTitle from "../common/SmollTitle";
 import Heading from "../common/Heading";
-import calender from "@/public/images/calender.png";
+import { IoIosCalendar } from "react-icons/io";
 
 const adultsOptions = ["1Adult", "2Adults", "3Adults", "4Adults"];
 const childrenOptions = ["Children", "1 Child", "2 Children", "3 Children"];
@@ -275,7 +275,7 @@ const BookingForm = ({ variant = "contact" }) => {
 
         <form onSubmit={handleSubmit} className="flex flex-col gap-3">
           {/* Date Pickers */}
-          <div className="relative">
+          <div className="relative bg-white w-full  lg:w-full flex flex-row justify-between item-center">
             <DatePicker
               selected={formData.checkIn}
               onChange={(date) => setFormData({ ...formData, checkIn: date })}
@@ -283,11 +283,13 @@ const BookingForm = ({ variant = "contact" }) => {
               dateFormat="dd/MM/yyyy"
               minDate={new Date()}
               className="w-full py-3 px-5 bg-white text-base text-textDark font-condensed focus:outline-0"
+              
             />
+            <IoIosCalendar className="text-primary mt-4 mr-4"/>
           </div>
           
 
-          <div className="relative">
+          <div className="relative bg-white w-full  lg:w-full flex flex-row justify-between item-center">
             <DatePicker
               selected={formData.checkOut}
               onChange={(date) => setFormData({ ...formData, checkOut: date })}
@@ -296,6 +298,7 @@ const BookingForm = ({ variant = "contact" }) => {
               minDate={formData.checkIn || new Date()}
               className="w-full py-3 px-5 bg-white text-base text-textDark font-condensed focus:outline-0"
             />
+            <IoIosCalendar className="text-primary mt-4 mr-4"/>
           </div>
 
           {/* --- Custom Dropdowns --- */}
@@ -306,7 +309,7 @@ const BookingForm = ({ variant = "contact" }) => {
               onChange={(value) => setFormData({ ...formData, adults: value })}
             >
               <div className="relative w-full sm:w-1/2">
-                <Listbox.Button className="relative w-full py-3 px-5 text-left bg-white rounded-md cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#AB8A62] flex justify-between items-center">
+                <Listbox.Button className="relative w-full py-3 px-5 text-left bg-white cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#AB8A62] flex justify-between items-center">
                   <span className="block text-textDark">{formData.adults}</span>
                   <ChevronUpDownIcon className="w-5 h-5 text-gray-500" />
                 </Listbox.Button>
@@ -350,7 +353,7 @@ const BookingForm = ({ variant = "contact" }) => {
               onChange={(value) => setFormData({ ...formData, children: value })}
             >
               <div className="relative w-full sm:w-1/2">
-                <Listbox.Button className="relative w-full py-3 px-5 text-left bg-white rounded-md cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#AB8A62] flex justify-between items-center">
+                <Listbox.Button className="relative w-full py-3 px-5 text-left bg-white cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#AB8A62] flex justify-between items-center">
                   <span className="block text-textDark">
                     {formData.children}
                   </span>

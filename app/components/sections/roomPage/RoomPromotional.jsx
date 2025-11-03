@@ -242,7 +242,7 @@ const RoomPromotional = () => {
                   viewport={{ once: true, amount: 0.3 }}
                 >
                   <Image
-                    className="w-full h-[400px] object-cover shadow-md"
+                    className="w-full h-[400px] object-cover shadow-md hover:scale-105 transition-transform duration-500"
                     src={room.img}
                     alt={room.title}
                   />
