@@ -258,7 +258,7 @@
 
 //   const handleMobileBtn = () => setMobileMenu(!mobileMenu);
 
-//   // 👇 Detect scroll position
+//   //  Detect scroll position
 //   useEffect(() => {
 //     const handleScroll = () => {
 //       setIsScrolled(window.scrollY > 50);
